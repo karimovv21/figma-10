@@ -1,0 +1,647 @@
+:root {
+  --b: #111111;
+  --bg: #caa892;
+  --w: #ffffff;
+  --y: #646464;
+  --g: #37806b;
+  --p: #caa892;
+  --bg2: #f8f8f8;
+  --i: #eeeeee;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  font-family: sans-serif;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 34px 4rem;
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+.links {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.links a {
+  text-decoration: none;
+  color: var(--b);
+  font-family: Open Sans;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.links button {
+  width: 97px;
+  height: 32px;
+  border: none;
+  background-color: var(--bg);
+  color: var(--w);
+  border-top-left-radius: 15px;
+  border-bottom-right-radius: 15px;
+  font-family: Open Sans;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 100%;
+}
+
+header {
+  padding: 0px 4rem;
+}
+
+.container {
+  margin-top: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 100px;
+}
+
+.text-1 {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.text-1 h6 {
+  font-family: Open Sans;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 100%;
+  color: var(--y);
+}
+
+.text-1 h1 {
+  font-family: Poppins;
+  font-weight: 600;
+  font-size: 62px;
+  line-height: 78px;
+  color: var(--b);
+}
+
+.text-1 p {
+  font-family: Open Sans;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 30px;
+  color: var(--y);
+}
+
+.text-1 button {
+  width: 142px;
+  height: 42px;
+  border: none;
+  background-color: var(--g);
+  color: var(--w);
+  border-top-left-radius: 15px;
+  border-bottom-right-radius: 15px;
+  font-family: Open Sans;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.container-2 {
+  margin-top: 100px;
+}
+
+.text-2 h6 {
+  font-family: Poppins;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 28px;
+  color: var(--y);
+}
+
+.text-01 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.text-01 h1 {
+  font-family: Poppins;
+  font-weight: 500;
+  font-size: 48px;
+  line-height: 78px;
+  color: var(--b);
+}
+
+.btns {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.btn1 {
+  background: none;
+  border: none;
+  width: 30px;
+  height: 29px;
+  box-shadow: -1px 3px 10px 0px #0000004d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+.btn1:hover {
+  background-color: #37806b;
+  color: #ffffff;
+}
+
+.btn1:hover svg path {
+  stroke: #ffffff;
+}
+
+.btn2 {
+  background: none;
+  border: none;
+  width: 30px;
+  height: 29px;
+  box-shadow: -1px 3px 10px 0px #0000004d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+.btn2:hover {
+  background-color: #37806b;
+  color: #ffffff;
+}
+
+.btn2:hover svg path {
+  stroke: #ffffff;
+}
+
+.cards {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 37px;
+  margin-top: 50px;
+}
+
+.card {
+  width: 425px;
+  height: 193px;
+  border-top-left-radius: 60px;
+  border-bottom-right-radius: 60px;
+  box-shadow: 0px 8px 20px 0px #00000024;
+  display: flex;
+  align-items: start;
+  gap: 18px;
+  justify-content: start;
+  padding: 40px;
+}
+
+.text-02 h2 {
+  font-family: Open Sans;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 24px;
+  color: var(--b);
+}
+
+.text-02 p {
+  font-family: Open Sans;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 18px;
+  color: var(--y);
+  margin-top: 8px;
+}
+
+.card-01 {
+  width: 425px;
+  height: 193px;
+  border-top-left-radius: 60px;
+  border-bottom-right-radius: 60px;
+  box-shadow: 0px 8px 20px 0px #00000024;
+  display: flex;
+  align-items: start;
+  gap: 18px;
+  justify-content: start;
+  padding: 40px;
+  background-color: var(--p);
+}
+
+.text-03 h2 {
+  font-family: Open Sans;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 24px;
+  color: var(--w);
+}
+
+.text-03 p {
+  font-family: Open Sans;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 18px;
+  color: var(--w);
+  margin-top: 8px;
+}
+
+.text-1 h1 {
+  width: 528px;
+}
+
+.text-1 img {
+  width: 200px;
+  height: 200px;
+}
+
+.cards-2 img {
+  position: absolute;
+}
+
+.container-3 {
+  margin-top: 100px;
+  height: 677px;
+  padding: 87px 4rem;
+  background-color: var(--bg2);
+}
+
+.container-3 h3 {
+  font-family: Poppins;
+  font-weight: 500;
+  font-size: 48px;
+  line-height: 48px;
+  text-align: center;
+  color: var(--b);
+}
+
+.cards-2 {
+  display: flex;
+  justify-content: center;
+  gap: 200px;
+  margin-top: 50px;
+}
+
+.card-2 {
+  width: 185px;
+  height: 182px;
+  padding: 47px 37px;
+  border-top-left-radius: 40px;
+  border-bottom-right-radius: 40px;
+  box-shadow: 0px 13px 16px 0px #0000001a;
+}
+
+.card-2 h1 {
+  font-family: Open Sans;
+  font-weight: 700;
+  font-size: 50px;
+  line-height: 50px;
+  text-align: center;
+  color: var(--b);
+}
+
+.card-2 h2 {
+  font-family: Open Sans;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 18px;
+  text-align: center;
+  color: var(--b);
+  margin-top: 8px;
+}
+
+.card-3 {
+  width: 185px;
+  height: 182px;
+  padding: 47px 37px;
+  border-top-left-radius: 40px;
+  border-bottom-right-radius: 40px;
+  margin-top: 96px;
+  box-shadow: 0px 13px 16px 0px #0000001a;
+}
+
+.card-3 h1 {
+  font-family: Open Sans;
+  font-weight: 700;
+  font-size: 50px;
+  line-height: 50px;
+  text-align: center;
+  color: var(--b);
+}
+
+.card-3 h2 {
+  font-family: Open Sans;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 18px;
+  text-align: center;
+  color: var(--b);
+  margin-top: 8px;
+}
+
+.line-1 {
+  position: absolute;
+  right: 250px;
+  margin-top: 100px;
+}
+
+.line-3 {
+  position: absolute;
+  left: 250px;
+  margin-top: 100px;
+}
+
+.line-2 {
+  position: absolute;
+  margin-top: 100px;
+}
+
+section {
+  padding: 0px 4rem;
+}
+
+.container-4 {
+  margin-top: 100px;
+}
+
+.container-4 h6 {
+  font-family: Poppins;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 20px;
+  color: var(--b);
+  text-align: center;
+}
+
+.container-4 h1 {
+  font-family: Poppins;
+  font-weight: 500;
+  font-size: 48px;
+  line-height: 48px;
+  color: var(--b);
+  text-align: center;
+}
+
+.cards-3 {
+  margin-top: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 84px;
+}
+
+.card-4 {
+  width: 571px;
+  height: 226px;
+  border-top-left-radius: 70px;
+  border-bottom-right-radius: 70px;
+  box-shadow: 7px 7px 30px 5px #42605426;
+  padding: 41px 100px;
+}
+
+.boy {
+  position: absolute;
+  margin-left: -150px;
+}
+
+.text-04 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.text-04 img {
+  float: left;
+}
+
+.text-04 h2 {
+  font-family: Open Sans;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 24px;
+  color: var(--b);
+}
+
+.text-04 span {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 16px;
+}
+
+.text-3 p {
+  margin-top: 8px;
+  font-family: Open Sans;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 18px;
+  color: var(--b);
+}
+
+.container-5 {
+  margin-top: 100px;
+  padding: 93px 0rem;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  background-color: var(--bg2);
+}
+
+.container-5 h6 {
+  font-family: Poppins;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 20px;
+  color: var(--b);
+}
+
+.container-5 h1 {
+  font-family: Poppins;
+  font-weight: 500;
+  font-size: 48px;
+  line-height: 48px;
+  color: var(--b);
+  margin-top: 21px;
+}
+
+.cards-4 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 136px;
+  margin-top: 82px;
+}
+
+.card-5 h2 {
+  font-family: Open Sans;
+  font-weight: 600;
+  font-size: 30px;
+  line-height: 30px;
+  color: var(--b);
+  margin-top: 60px;
+}
+
+.card-5 p {
+  font-family: Open Sans;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 18px;
+  margin-top: 17px;
+  color: var(--b);
+}
+
+.card-5 button {
+  width: 271px;
+  height: 53px;
+  background-color: var(--g);
+  border: none;
+  border-top-left-radius: 25px;
+  border-bottom-right-radius: 25px;
+  margin-top: 45px;
+  font-family: Open Sans;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 18px;
+  color: var(--w);
+}
+
+.container-6 {
+  margin-top: 100px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+}
+
+.container-6 h1 {
+  font-family: Poppins;
+  font-weight: 500;
+  font-size: 48px;
+  line-height: 48px;
+  color: var(--b);
+}
+
+.container-6 p {
+  font-family: Open Sans;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 18px;
+  text-align: center;
+  color: var(--b);
+}
+
+.inputs {
+  display: flex;
+  align-items: center;
+}
+
+.inputs input {
+  width: 772px;
+  height: 50px;
+  border-top-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+  padding: 0px 27px;
+  font-family: Raleway;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 18px;
+  border: none;
+  background-color: var(--i);
+}
+
+.inputs button {
+  position: absolute;
+  right: 359px;
+  width: 180px;
+  height: 50px;
+  background-color: var(--g);
+  border: none;
+  color: var(--w);
+  border-bottom-right-radius: 20px;
+  font-family: Open Sans;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 18px;
+  text-align: center;
+}
+
+footer {
+  background-color: var(--bg2);
+  padding: 92px 0rem;
+  margin-top: 100px;
+}
+
+.footer {
+  display: flex;
+  padding: 0px 4rem;
+  justify-content: center;
+  gap: 100px;
+}
+
+.links-2 {
+  display: flex;
+  gap: 100px;
+  justify-content: center;
+}
+
+.link-1 {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.webs {
+  margin-top: 15px;
+}
+
+.logo p {
+  font-family: Open Sans;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 18px;
+  margin-top: 15px;
+  color: var(--b);
+}
+
+.link a {
+  font-family: Open Sans;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 24px;
+  color: var(--b);
+  text-decoration: none;
+}
+
+.link-1 a {
+  font-family: Open Sans;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 18px;
+}
+
+hr {
+  margin-top: 50px;
+}
+
+footer h6 {
+  font-family: Open Sans;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 18px;
+  color: var(--b);
+  text-align: center;
+  margin-top: 15px;
+}
